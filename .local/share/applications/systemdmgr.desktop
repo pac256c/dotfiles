@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Systemd Manager
+GenericName=Systemd Manager
+Comment=tool for managing systemd and viewing journald logs
+StartupNotify=true
+Terminal=true
+Exec=sh -c 'sudo XDG_CONFIG_HOME="$HOME/.config" XDG_DATA_HOME="$HOME/.local/share" EDITOR=$(which nvim) systemd-manager-tui'
+Icon=timeshift
+Categories=System

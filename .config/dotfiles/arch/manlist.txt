@@ -19,3 +19,4 @@ leetcode-cli night-slayer18/leetcode-cli type=npm;npm=@night-slayer18/leetcode-c
 
 # Nerd fonts (not packaged in the AUR), built from the upstream release zip.
 simpleglass-kde-theme pac256c/simple-glass-kde type=git
+clifp oblivioncth/CLIFp type=git

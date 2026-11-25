@@ -2,7 +2,7 @@
 	email = pac256c@example.com
 	name = pac256c
 [diff]
-	tool = nvim
+	tool = nvimdiff
 [difftool "nvim"]
 	cmd = nvim -d \"$LOCAL\" \"$REMOTE\"\n\n
 [difftool]
@@ -11,3 +11,7 @@
 	defaultBranch = main
 [safe]
 	directory = /home/peter8pie/documents/projects/simple-glass-kde
+[difftool "nvimdiff"]
+	cmd = ~/.local/bin/git-nvim-diff \"$LOCAL\" \"$REMOTE\"
+[alias]
+	diffbase = !git difftool $(git merge-base main HEAD)

@@ -1,0 +1,3 @@
+system:
+  env:
+    HOME: /home/peter8pie/.local/share/steam

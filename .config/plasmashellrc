@@ -1,8 +1,9 @@
-[PlasmaViews][Panel 392]
+[PlasmaViews][Panel 420]
 floating=1
+panelLengthMode=0
 shell=org.kde.plasma.desktop
 
-[PlasmaViews][Panel 392][Defaults]
+[PlasmaViews][Panel 420][Defaults]
 thickness=46
 
 [Updates]

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=My Games
+Exec=/home/peter8pie/.local/bin/lutris-wrapper
+Type=Application
+Icon=lutris
+Terminal=false
+StartupWMClass=lutris-wrapper
+Categories=Game

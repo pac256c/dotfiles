@@ -15,6 +15,9 @@
 * maybe rename files eventually to use snakecase/kebabcase when i copy stuff over to linux?
 * maybe import google calendar / contacts / photos to scrolling photos?
 * install tailscale, maybe i can ssh into here from work computer.
+* look through programs on windows, see what im missing.
+* lets also move Steam folder, Flashpoint, Minecraft, EMUs, ScummVM, etc to Games.
+* figure out how to auto-update minecraft version in prism->Latest
 
 # Popup/nvim stuff - if we are in an nvim session
 * nvim scrollbar - maybe petertriho/nvim-scrollbar
@@ -28,7 +31,8 @@
   * would maybe require installing some DAPs (debug adapter protocols) in nvim?
 
 # Yazi/kitty stuff
-* complete gitp4v extension - should have multiple WS/branch options.
+* complete gitp4v extension - should have multiple WS/branch options. and something for
+  * google drive, proton drive?, maybe google photos too?
 * preview for word/powerpoint/xls, etc.
 * update open shortcuts to use new programs
 * maybe i can use FUSE to go into archives/manipulate files

@@ -14,7 +14,7 @@ if command -v systemvtrl &>/dev/null; then
   systemctl --user import-environment GNUPGHOME
 fi
 
-# load nvm   
+# load nvm  
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
@@ -23,6 +23,12 @@ eval "$(zoxide init zsh --cmd cd)"
 
 # initialize atuin
 eval "$(atuin init zsh)"
+
+# nice stuff for git diff
+git config --global diff.tool nvimdiff
+git config --global difftool.nvimdiff.cmd '~/.local/bin/git-nvim-diff "$LOCAL" "$REMOTE"'
+git config --global difftool.prompt false
+git config --global alias.diffbase '!git difftool $(git merge-base main HEAD)'
 
 # trigger bell on any task longer than 3 seconds, but turn sound off
 unsetopt beep

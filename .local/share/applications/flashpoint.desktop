@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Flashpoint
+GenericName=Flashpoint
+Comment=Play legacy flash games in emu
+StartupNotify=true
+Exec=$HOME/.local/share/Flashpoint/start-flashpoint.sh
+Icon=adobe-flashplayer
+Categories=Game

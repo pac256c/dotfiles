@@ -5,9 +5,9 @@ RightButton;NoModifier=org.kde.contextmenu
 [ActionPlugins][1]
 RightButton;NoModifier=org.kde.contextmenu
 
-[Containments][391]
-ItemGeometries-1600x1200=Applet-417:1184,364.849,416,384,0;Applet-418:1184,752,416,384,0;
-ItemGeometriesHorizontal=Applet-417:1184,364.849,416,384,0;Applet-418:1184,752,416,384,0;
+[Containments][419]
+ItemGeometries-1600x1200=Applet-447:1184,400,416,368,0;Applet-446:1184,768,416,368,0;
+ItemGeometriesHorizontal=Applet-447:1184,400,416,368,0;Applet-446:1184,768,416,368,0;
 activityId=1e2e4f04-a5c6-401e-9d59-b87d71272389
 formfactor=0
 immutability=1
@@ -16,34 +16,34 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
-[Containments][391][Applets][417]
-immutability=1
-plugin=org.kde.plasma.mediaframe
-
-[Containments][391][Applets][417][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][391][Applets][417][Configuration][Paths]
-pathList={"path":"file:///home/peter8pie/pictures/"\\,"type":"folder"}
-
-[Containments][391][Applets][418]
+[Containments][419][Applets][446]
 immutability=1
 plugin=org.kde.plasma.weather
 
-[Containments][391][Applets][418][Configuration][ConfigDialog]
+[Containments][419][Applets][446][Configuration][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
-[Containments][391][Applets][418][Configuration][WeatherStation]
+[Containments][419][Applets][446][Configuration][WeatherStation]
 placeDisplayName=Cambridge (MA), United States, US
 placeInfo=Cambridge (MA), United States, US|4931972
 provider=bbcukmet
 
-[Containments][391][Wallpaper][org.kde.image][General]
+[Containments][419][Applets][447]
+immutability=1
+plugin=org.kde.plasma.mediaframe
+
+[Containments][419][Applets][447][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][419][Applets][447][Configuration][Paths]
+pathList={"path":"file:///home/peter8pie/pictures/"\\,"type":"folder"}
+
+[Containments][419][Wallpaper][org.kde.image][General]
 Image=file:///usr/share/backgrounds/SimpleGlass/WhiteSur.jpg
 
-[Containments][392]
+[Containments][420]
 activityId=
 formfactor=2
 immutability=1
@@ -52,35 +52,35 @@ location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
-[Containments][392][Applets][393]
+[Containments][420][Applets][421]
 immutability=1
 plugin=org.kde.plasma.kickoff
 
-[Containments][392][Applets][393][Configuration]
+[Containments][420][Applets][421][Configuration]
 icon=preferences-system-linux
 popupHeight=558
 popupWidth=607
 
-[Containments][392][Applets][393][Configuration][General]
+[Containments][420][Applets][421][Configuration][General]
 favoritesPortedToKAstats=true
 icon=preferences-system-linux
 
-[Containments][392][Applets][394]
+[Containments][420][Applets][422]
 immutability=1
 plugin=org.kde.plasma.pager
 
-[Containments][392][Applets][395]
+[Containments][420][Applets][423]
 immutability=1
 plugin=org.kde.plasma.icontasks
 
-[Containments][392][Applets][395][Configuration][General]
+[Containments][420][Applets][423][Configuration][General]
 launchers=applications:kitty.desktop,preferred://browser
 
-[Containments][392][Applets][396]
+[Containments][420][Applets][424]
 immutability=1
 plugin=org.kde.plasma.marginsseparator
 
-[Containments][392][Applets][397]
+[Containments][420][Applets][425]
 activityId=
 formfactor=0
 immutability=1
@@ -91,99 +91,103 @@ popupHeight=432
 popupWidth=432
 wallpaperplugin=org.kde.image
 
-[Containments][392][Applets][397][Applets][398]
+[Containments][420][Applets][425][Applets][426]
 immutability=1
 plugin=org.kde.kdeconnect
 
-[Containments][392][Applets][397][Applets][399]
+[Containments][420][Applets][425][Applets][427]
 immutability=1
 plugin=org.kde.plasma.vault
 
-[Containments][392][Applets][397][Applets][400]
+[Containments][420][Applets][425][Applets][428]
 immutability=1
 plugin=org.kde.plasma.networkmanagement
 
-[Containments][392][Applets][397][Applets][401]
+[Containments][420][Applets][425][Applets][429]
 immutability=1
 plugin=org.kde.plasma.weather
 
-[Containments][392][Applets][397][Applets][402]
+[Containments][420][Applets][425][Applets][430]
 immutability=1
 plugin=org.kde.plasma.cameraindicator
 
-[Containments][392][Applets][397][Applets][403]
+[Containments][420][Applets][425][Applets][431]
 immutability=1
 plugin=org.kde.plasma.volume
 
-[Containments][392][Applets][397][Applets][403][Configuration][General]
+[Containments][420][Applets][425][Applets][431][Configuration][General]
 migrated=true
 
-[Containments][392][Applets][397][Applets][404]
+[Containments][420][Applets][425][Applets][432]
 immutability=1
 plugin=org.kde.plasma.printmanager
 
-[Containments][392][Applets][397][Applets][405]
+[Containments][420][Applets][425][Applets][433]
 immutability=1
 plugin=org.kde.plasma.keyboardlayout
 
-[Containments][392][Applets][397][Applets][406]
+[Containments][420][Applets][425][Applets][434]
 immutability=1
 plugin=org.kde.plasma.dwellclicker
 
-[Containments][392][Applets][397][Applets][407]
+[Containments][420][Applets][425][Applets][435]
 immutability=1
 plugin=org.kde.plasma.keyboardindicator
 
-[Containments][392][Applets][397][Applets][408]
+[Containments][420][Applets][425][Applets][436]
 immutability=1
 plugin=org.kde.kscreen
 
-[Containments][392][Applets][397][Applets][409]
+[Containments][420][Applets][425][Applets][437]
 immutability=1
 plugin=org.kde.plasma.manage-inputmethod
 
-[Containments][392][Applets][397][Applets][410]
+[Containments][420][Applets][425][Applets][438]
 immutability=1
 plugin=org.kde.plasma.notifications
 
-[Containments][392][Applets][397][Applets][411]
+[Containments][420][Applets][425][Applets][439]
 immutability=1
 plugin=org.kde.plasma.devicenotifier
 
-[Containments][392][Applets][397][Applets][412]
+[Containments][420][Applets][425][Applets][440]
 immutability=1
 plugin=org.kde.plasma.clipboard
 
-[Containments][392][Applets][397][Applets][415]
-immutability=1
-plugin=org.kde.plasma.brightness
-
-[Containments][392][Applets][397][Applets][416]
+[Containments][420][Applets][425][Applets][443]
 immutability=1
 plugin=org.kde.plasma.battery
 
-[Containments][392][Applets][397][General]
+[Containments][420][Applets][425][Applets][444]
+immutability=1
+plugin=org.kde.plasma.brightness
+
+[Containments][420][Applets][425][Applets][448]
+immutability=1
+plugin=org.kde.plasma.mediacontroller
+
+[Containments][420][Applets][425][General]
 extraItems=org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.weather,org.kde.plasma.battery,org.kde.plasma.cameraindicator,org.kde.plasma.bluetooth,org.kde.kupapplet,org.kde.plasma.volume,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardindicator,org.kde.plasma.mediacontroller,org.kde.kscreen,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.clipboard
 knownItems=org.kde.kdeconnect,org.kde.plasma.vault,org.kde.plasma.networkmanagement,org.kde.plasma.brightness,org.kde.plasma.weather,org.kde.plasma.battery,org.kde.plasma.cameraindicator,org.kde.plasma.bluetooth,org.kde.kupapplet,org.kde.plasma.volume,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardindicator,org.kde.plasma.mediacontroller,org.kde.kscreen,org.kde.plasma.manage-inputmethod,org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.clipboard
 
-[Containments][392][Applets][413]
+[Containments][420][Applets][441]
 immutability=1
 plugin=org.kde.plasma.digitalclock
 
-[Containments][392][Applets][413][Configuration]
+[Containments][420][Applets][441][Configuration]
 popupHeight=325
 popupWidth=455
 
-[Containments][392][Applets][413][Configuration][Appearance]
+[Containments][420][Applets][441][Configuration][Appearance]
 fontFamily=Ubuntu Nerd Font
 fontSize=9
 
-[Containments][392][Applets][414]
+[Containments][420][Applets][442]
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
-[Containments][392][General]
-AppletOrder=393;394;395;396;397;413;414
+[Containments][420][General]
+AppletOrder=421;422;423;424;425;441;442
 
 [ScreenMapping]
 itemsOnDisabledScreens=0,9be799b2-c196-4841-a175-2c9499bbcfe4,1,desktop:/Desktop
