@@ -6,7 +6,7 @@ pkgdesc="SimpleGlass KDE Plasma global theme"
 arch=('any')
 url="https://github.com/pac256c/simple-glass-kde"
 license=('GPL-3.0-or-later')
-depends=('plasma-desktop' 'plasma-workspace' 'kwin' 'aurorae' 'darkly' 'gtk3' 'gtk4' 'hicolor-icon-theme' 'sddm' 'catppuccin-cursors-mocha')
+depends=('plasma-desktop' 'plasma-workspace' 'kwin' 'aurorae' 'darkly' 'gtk3' 'gtk4' 'hicolor-icon-theme' 'catppuccin-cursors-mocha')
 makedepends=('git')
 options=('!strip' '!debug')
 source=("$pkgname::git+https://github.com/pac256c/simple-glass-kde.git")
@@ -38,9 +38,6 @@ package() {
   cp -r icons/Tela-dark "$pkgdir/usr/share/icons/Tela-dark"
 
   install -Dm644 wallpaper/WhiteSur.jpg "$pkgdir/usr/share/backgrounds/SimpleGlass/WhiteSur.jpg"
-
-  install -d "$pkgdir/usr/share/sddm/themes"
-  cp -r sddm/TerminalStyleLogin "$pkgdir/usr/share/sddm/themes/TerminalStyleLogin"
 
   install -d "$pkgdir/usr/share/simpleglass/examples"
   install -m644 README.md "$pkgdir/usr/share/simpleglass/examples/README.md"
