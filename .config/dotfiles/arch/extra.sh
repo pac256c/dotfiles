@@ -52,4 +52,27 @@ mkdir -p ~/.local/share/gnupg
 chmod 700 ~/.local/share/gnupg
 if [ -d ~/.gnupg ]; then cp -r ~/.gnupg/. ~/.local/share/gnupg/ && rm -rf ~/.gnupg; fi
 
+# Apply the SimpleGlass global theme when running inside a Plasma session.
+# (The theme package only installs the files; nothing selects it automatically.)
+simpleglass_lf="com.github.pac256c.SimpleGlass"
+if [[ -d "/usr/share/plasma/look-and-feel/$simpleglass_lf" ]] && command -v plasma-apply-lookandfeel >/dev/null 2>&1; then
+  if [[ -n "${DBUS_SESSION_BUS_ADDRESS:-}" ]] && { [[ -n "${WAYLAND_DISPLAY:-}" ]] || [[ -n "${DISPLAY:-}" ]]; }; then
+    current_lf=""
+    if command -v kreadconfig6 >/dev/null 2>&1; then
+      current_lf=$(kreadconfig6 --file kdeglobals --group KDE --key LookAndFeelPackage 2>/dev/null || true)
+    fi
+    if [[ "$current_lf" == "$simpleglass_lf" ]]; then
+      log "  SimpleGlass global theme already applied"
+    elif plasma-apply-lookandfeel -a "$simpleglass_lf"; then
+      log "  applied SimpleGlass global theme"
+    else
+      log "  WARNING: failed to apply SimpleGlass; run: plasma-apply-lookandfeel -a $simpleglass_lf"
+    fi
+  else
+    log "  skipping SimpleGlass apply (no graphical session); run after login: plasma-apply-lookandfeel -a $simpleglass_lf"
+  fi
+else
+  log "  SimpleGlass theme not installed; skipping apply"
+fi
+
 log "extra.sh: done."
