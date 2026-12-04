@@ -1,0 +1,55 @@
+# Maintainer: pac256c
+pkgname=simpleglass-kde-theme
+pkgver=r2.234b9c8
+pkgrel=1
+pkgdesc="SimpleGlass KDE Plasma global theme"
+arch=('any')
+url="https://github.com/pac256c/simple-glass-kde"
+license=('GPL-3.0-or-later')
+depends=('plasma-desktop' 'plasma-workspace' 'kwin' 'aurorae' 'darkly' 'gtk3' 'gtk4' 'hicolor-icon-theme' 'sddm' 'catppuccin-cursors-mocha')
+makedepends=('git')
+options=('!strip' '!debug')
+source=("$pkgname::git+https://github.com/pac256c/simple-glass-kde.git")
+sha256sums=('SKIP')
+
+pkgver() {
+  cd "$srcdir/$pkgname"
+  printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+}
+
+package() {
+  cd "$srcdir/$pkgname"
+
+  install -d "$pkgdir/usr/share/aurorae/themes"
+  cp -r aurorae/SimpleGlass "$pkgdir/usr/share/aurorae/themes/"
+
+  install -Dm644 color-schemes/SimpleGlass.colors "$pkgdir/usr/share/color-schemes/SimpleGlass.colors"
+
+  install -d "$pkgdir/usr/share/plasma/desktoptheme"
+  cp -r plasma/desktoptheme/SimpleGlass "$pkgdir/usr/share/plasma/desktoptheme/"
+
+  install -d "$pkgdir/usr/share/plasma/look-and-feel"
+  cp -r plasma/look-and-feel/com.github.pac256c.SimpleGlass "$pkgdir/usr/share/plasma/look-and-feel/"
+
+  install -d "$pkgdir/usr/share/themes"
+  cp -r gtk/SimpleGlass "$pkgdir/usr/share/themes/SimpleGlass"
+
+  install -d "$pkgdir/usr/share/icons"
+  cp -r icons/Tela-dark "$pkgdir/usr/share/icons/Tela-dark"
+
+  install -Dm644 wallpaper/WhiteSur.jpg "$pkgdir/usr/share/backgrounds/SimpleGlass/WhiteSur.jpg"
+
+  install -d "$pkgdir/usr/share/sddm/themes"
+  cp -r sddm/TerminalStyleLogin "$pkgdir/usr/share/sddm/themes/TerminalStyleLogin"
+
+  install -d "$pkgdir/usr/share/simpleglass/examples"
+  install -m644 README.md "$pkgdir/usr/share/simpleglass/examples/README.md"
+
+  gtk-update-icon-cache -f "$pkgdir/usr/share/icons/Tela-dark" 2>/dev/null || true
+}
+
+post_install() {
+  gtk-update-icon-cache -f /usr/share/icons/Tela-dark 2>/dev/null || true
+  echo "Apply the global theme with:"
+  echo "  plasma-apply-lookandfeel -a com.github.pac256c.SimpleGlass --resetLayout"
+}
