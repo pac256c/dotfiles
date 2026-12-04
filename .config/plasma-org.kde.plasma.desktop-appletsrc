@@ -175,7 +175,7 @@ immutability=1
 plugin=org.kde.plasma.digitalclock
 
 [Containments][420][Applets][441][Configuration]
-popupHeight=325
+popupHeight=451
 popupWidth=455
 
 [Containments][420][Applets][441][Configuration][Appearance]

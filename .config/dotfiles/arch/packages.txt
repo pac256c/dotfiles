@@ -27,6 +27,7 @@ codec2
 cuda
 darkly
 deckcraft-bin
+desmume
 discord
 discover
 dolphin
@@ -43,6 +44,7 @@ fzf
 git
 github-cli
 gridcraft-bin
+htop
 hyperv
 imagemagick
 jdk-openjdk
@@ -70,7 +72,6 @@ krdp
 kscreen
 kscreenlocker
 ksshaskpass
-ksystemlog
 ksystemstats
 kup
 kvazaar
@@ -99,6 +100,7 @@ lilv
 linux
 linux-firmware
 lutris
+mgba-qt
 milou
 mkinitcpio
 nano
@@ -120,6 +122,8 @@ oxygen-sounds
 pdfcraft-bin
 phonon-qt5-gstreamer
 photocraft-bin
+php
+pipewire-module-xrdp
 plasma5support
 plasma-activities
 plasma-activities-stats
@@ -146,6 +150,7 @@ polkit-kde-agent
 poppler
 powerdevil
 print-manager
+prismlauncher
 python-numpy
 python-pint
 python-pip
@@ -158,18 +163,21 @@ qt5-multimedia
 qt5-quickcontrols
 resvg
 rtmpdump
+scummvm
 sddm-kcm
 signon-kwallet-extension
 smbclient
 soundcraft-bin
 spectacle
 spirv-headers
+steam
 sudo
 svt-hevc
 svt-vp9
 sweeper
-systemdgenie
+systemd-manager-tui
 systemsettings
+tailscale
 tesseract
 tlrc
 tmux
@@ -193,6 +201,9 @@ vulkan-tools
 wget
 which
 win32yank-bin
+wine
+wine-gecko
+wine-mono
 wl-clipboard
 wordcraft-bin
 wpa_supplicant
